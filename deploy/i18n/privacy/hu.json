@@ -15,6 +15,7 @@
   "s2.li6": "<strong>Nyilvános tartalom:</strong> az általad hozzáadott értékeléseket, visszaigazolásokat, bejegyzéseket és helyeket bárki láthatja. Ha bekapcsolod a Tribù funkciót, a többi regisztrált tag látja az általad megadott nevet, várost, nyelveket és kultúrákat.",
   "s2.li7": "<strong>Helyzet:</strong> csak ha engedélyt adsz rá, hogy megmutassuk a közeli helyeket és felismerjük a városodat. Nem tároljuk, merre jársz.",
   "s2.li8": "<strong>A helyek statisztikái:</strong> megszámoljuk, hányszor nyitják meg egy hely oldalát, illetve hányszor koppintanak a Hívás, a Weboldal vagy az Útvonal gombra. Nem rögzítjük, ki tette.",
+  "s2.li9": "<strong>Űrlapok a weboldalon (várólista és Business):</strong> az e-mail-címed, a weboldal nyelve és a dátum. Csak arra használjuk őket a hozzájárulásoddal, hogy elküldjük neked a meghívót, felismerjük az első feliratkozókat, vagy válaszoljunk neked. Legkésőbb 12 hónappal a meghívó vagy a válasz után töröljük őket, vagy korábban, ha kéred.",
   "s3.h": "3. Különleges adatok (GDPR 9. cikk)",
   "s3.p1": "A Rootsy <strong>nem kérdezi a vallásodat</strong>: úgy is kereshetsz istentiszteleti helyeket, hogy nem adod meg. Az egészségügyi adatok, amelyeket a profilodban az SOS oldalhoz megadsz (vércsoport, allergiák, betegségek, gyógyszerek), <strong>csak a te eszközödön maradnak</strong>, és nem jutnak el a szervereinkre. A származási ország és a kultúrák elárulhatják a származásodat: megadásuk önkéntes, és bármikor eltávolíthatod őket a profilodból.",
   "s4.h": "4. Az adatkezelés céljai",
