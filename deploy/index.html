@@ -225,6 +225,7 @@
   .biz p.form-note { font-size: 13px; line-height: 1.5; margin: 12px 0 0; }
   .form-note a { color: inherit; text-decoration: underline; }
   .beta-form button:disabled, .biz-form button:disabled { opacity: 0.6; cursor: default; }
+  .sticky-cta.sticky-off { opacity: 0; visibility: hidden; pointer-events: none; }
   .beta p.form-msg, .biz p.form-msg { font-size: 16px; font-weight: 700; line-height: 1.5; margin: 14px 0 0; opacity: 1; }
   .beta p.form-msg:empty, .biz p.form-msg:empty { margin: 0; }
   .form-msg:focus { outline: none; }
@@ -1669,6 +1670,26 @@ var LANG_META = {
   };
 })();
 
+// Il pulsante fisso in basso porta al modulo: quando un modulo è sullo schermo
+// si nasconde, così non copre la nota con il link alla Privacy.
+if ('IntersectionObserver' in window) (function () {
+  const visibili = new Set();
+  const occhio = new IntersectionObserver(function (voci) {
+    voci.forEach(function (v) { visibili[v.isIntersecting ? 'add' : 'delete'](v.target); });
+    document.querySelector('.sticky-cta').classList.toggle('sticky-off', visibili.size > 0);
+  });
+  document.querySelectorAll('.beta, .biz').forEach(function (el) { occhio.observe(el); });
+})();
+
+// Link diretto alla lista d'attesa (myrootsy.com/#beta, da usare sui social):
+// niente finestra "Cosa ti porta su Rootsy?", si arriva subito al modulo.
+const LINK_MODULO = location.hash === '#beta';
+if (LINK_MODULO) window.addEventListener('load', function () {
+  setTimeout(function () {
+    document.getElementById('beta').scrollIntoView({ behavior: 'instant', block: 'center' });
+  }, 100);
+});
+
 // Auto-rileva lingua tra quelle disponibili in I18N
 (function () {
   let saved=null;
@@ -1680,7 +1701,7 @@ var LANG_META = {
   const pageLang=window.ROOTSY_PAGE_LANG;
   if (pageLang && avail.includes(pageLang)) {
     applyLang(pageLang);
-    try { if (!localStorage.getItem('rootsy-audience-chosen')) setTimeout(showAudWelcome, 500); } catch(e){}
+    try { if (!LINK_MODULO && !localStorage.getItem('rootsy-audience-chosen')) setTimeout(showAudWelcome, 500); } catch(e){}
     return;
   }
   const initial=(saved && avail.includes(saved)) ? saved : (avail.includes(browser) ? browser : 'it');
@@ -1723,7 +1744,7 @@ function hideLangWelcome(){
     // scelto l'audience (Privati o Business), mostro il modal audience.
     try {
       var chosen = localStorage.getItem('rootsy-audience-chosen');
-      if (!chosen) setTimeout(showAudWelcome, 150);
+      if (!chosen && !LINK_MODULO) setTimeout(showAudWelcome, 150);
     } catch(e) {}
   }, 350);
 }
