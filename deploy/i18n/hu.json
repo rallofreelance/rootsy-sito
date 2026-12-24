@@ -264,6 +264,8 @@
  "form.note": "Az e-mail-címed a németországi adatbázisunkban marad. Bármikor leiratkozhatsz.",
  "form.ok": "Kész! Rajta vagy a listán. Írunk neked, amikor a Rootsy megérkezik az országodba.",
  "form.okBiz": "Köszönjük! E-mailben válaszolunk neked.",
+ "form.check": "Már majdnem kész! Nyisd meg az e-mailt, amelyet küldtünk, és erősítsd meg. Ha már rajta vagy a listán, nem kapsz semmit.",
+ "form.expired": "Ez a link már nem érvényes. Iratkozz fel újra.",
  "form.err": "Nem sikerült. Ellenőrizd a címet, és próbáld újra, vagy írj nekünk: hello@myrootsy.com",
  "footer.tagline": "A világod a kezedben. Érezd magad otthon, bárhol.",
  "footer.product": "Termék",

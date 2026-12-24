@@ -264,6 +264,8 @@
  "form.note": "Emailul tău rămâne în baza noastră de date din Germania. Te poți dezabona oricând.",
  "form.ok": "Gata! Ești pe listă. Îți scriem când Rootsy ajunge în țara ta.",
  "form.okBiz": "Mulțumim! Îți răspundem prin email.",
+ "form.check": "Aproape gata! Deschide e-mailul pe care ți l-am trimis și confirmă. Dacă ești deja pe listă, nu primești nimic.",
+ "form.expired": "Acest link nu mai este valabil. Înscrie-te din nou.",
  "form.err": "Nu a funcționat. Verifică adresa și încearcă din nou sau scrie-ne: hello@myrootsy.com",
  "footer.tagline": "Lumea ta, în mâinile tale. Simte-te acasă, oriunde.",
  "footer.product": "Produs",

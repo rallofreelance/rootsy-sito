@@ -264,6 +264,8 @@
  "form.note": "Sinu e-posti aadress on meie andmebaasis Saksamaal. Võid nimekirjast lahkuda, millal soovid.",
  "form.ok": "Valmis! Oled nimekirjas. Kirjutame sulle, kui Rootsy jõuab sinu riiki.",
  "form.okBiz": "Aitäh! Vastame sulle e-kirjaga.",
+ "form.check": "Peaaegu valmis! Ava kiri, mille sulle saatsime, ja kinnita. Kui oled juba nimekirjas, ei tule midagi.",
+ "form.expired": "See link ei kehti enam. Pane end uuesti kirja.",
  "form.err": "See ei õnnestunud. Kontrolli aadressi ja proovi uuesti või kirjuta meile: hello@myrootsy.com",
  "footer.tagline": "Sinu maailm sinu kätes. Tunne end nagu kodus, kõikjal.",
  "footer.product": "Toode",

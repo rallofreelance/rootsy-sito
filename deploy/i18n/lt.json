@@ -264,6 +264,8 @@
  "form.note": "Tavo el. paštas lieka mūsų duomenų bazėje Vokietijoje. Išsiregistruoti gali bet kada.",
  "form.ok": "Atlikta! Esi sąraše. Parašysime tau, kai Rootsy pasieks tavo šalį.",
  "form.okBiz": "Ačiū! Atsakysime tau el. paštu.",
+ "form.check": "Beveik baigta! Atidaryk laišką, kurį tau išsiuntėme, ir patvirtink. Jei jau esi sąraše, nieko negausi.",
+ "form.expired": "Ši nuoroda nebegalioja. Užsirašyk iš naujo.",
  "form.err": "Nepavyko. Patikrink adresą ir bandyk dar kartą arba parašyk mums: hello@myrootsy.com",
  "footer.tagline": "Tavo pasaulis tavo rankose. Jauskis kaip namie, bet kur.",
  "footer.product": "Produktas",

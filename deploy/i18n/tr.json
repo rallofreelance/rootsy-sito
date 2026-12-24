@@ -264,6 +264,8 @@
  "form.note": "E-postan Almanya'daki veritabanımızda kalır. İstediğin zaman listeden çıkabilirsin.",
  "form.ok": "Tamam! Listedesin. Rootsy ülkende yayına girdiğinde sana yazacağız.",
  "form.okBiz": "Teşekkürler! Sana e-postayla cevap vereceğiz.",
+ "form.check": "Neredeyse tamam! Sana gönderdiğimiz e-postayı aç ve onayla. Zaten listedeysen bir şey gelmez.",
+ "form.expired": "Bu bağlantı artık geçerli değil. Lütfen yeniden kaydol.",
  "form.err": "Olmadı. Adresi kontrol edip tekrar dene ya da bize yaz: hello@myrootsy.com",
  "footer.tagline": "Dünyan senin elinde. Nerede olursan ol evinde hisset.",
  "footer.product": "Ürün",
