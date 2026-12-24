@@ -264,6 +264,8 @@
  "form.note": "Tvoj e-mail zostáva v našej databáze v Nemecku. Odhlásiť sa môžeš kedykoľvek.",
  "form.ok": "Hotovo! Si na zozname. Napíšeme ti, keď Rootsy príde do tvojej krajiny.",
  "form.okBiz": "Ďakujeme! Odpovieme ti e-mailom.",
+ "form.check": "Už to skoro je! Otvor e-mail, ktorý sme ti poslali, a potvrď ho. Ak už na zozname si, nič nepríde.",
+ "form.expired": "Tento odkaz už neplatí. Zapíš sa znova.",
  "form.err": "Nepodarilo sa to. Skontroluj adresu a skús to znova alebo nám napíš: hello@myrootsy.com",
  "footer.tagline": "Tvoj svet v tvojich rukách. Cíť sa ako doma, kdekoľvek.",
  "footer.product": "Produkt",

@@ -264,6 +264,8 @@
  "form.note": "Sähköpostiosoitteesi pysyy tietokannassamme Saksassa. Voit poistua listalta milloin tahansa.",
  "form.ok": "Valmista! Olet listalla. Kirjoitamme sinulle, kun Rootsy tulee maahasi.",
  "form.okBiz": "Kiitos! Vastaamme sinulle sähköpostitse.",
+ "form.check": "Melkein valmista! Avaa lähettämämme sähköposti ja vahvista. Jos olet jo listalla, mitään ei tule.",
+ "form.expired": "Tämä linkki ei ole enää voimassa. Ilmoittaudu uudelleen.",
  "form.err": "Se ei onnistunut. Tarkista osoite ja yritä uudelleen tai kirjoita meille: hello@myrootsy.com",
  "footer.tagline": "Maailmasi, käsissäsi. Tunne olosi kotoisaksi, missä tahansa.",
  "footer.product": "Tuote",

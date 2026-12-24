@@ -264,6 +264,8 @@
  "form.note": "Din mejladress stannar i vår databas i Tyskland. Du kan lämna listan när du vill.",
  "form.ok": "Klart! Du står på listan. Vi skriver till dig när Rootsy kommer till ditt land.",
  "form.okBiz": "Tack! Vi svarar dig via mejl.",
+ "form.check": "Nästan klart! Öppna mejlet vi har skickat till dig och bekräfta. Står du redan på listan kommer inget mejl.",
+ "form.expired": "Den här länken gäller inte längre. Anmäl dig igen.",
  "form.err": "Det gick inte. Kontrollera adressen och försök igen, eller skriv till oss: hello@myrootsy.com",
  "footer.tagline": "Din värld, i dina händer. Känn dig hemma, var som helst.",
  "footer.product": "Produkt",

@@ -264,6 +264,8 @@
  "form.note": "Email-i yt mbetet në bazën tonë të të dhënave në Gjermani. Mund të dalësh nga lista kur të duash.",
  "form.ok": "U krye! Je në listë. Do të të shkruajmë kur Rootsy të vijë në vendin tënd.",
  "form.okBiz": "Faleminderit! Do të të përgjigjemi me email.",
+ "form.check": "Gati mbaruam! Hap email-in që të dërguam dhe konfirmo. Nëse je tashmë në listë, nuk të vjen asgjë.",
+ "form.expired": "Kjo lidhje nuk vlen më. Regjistrohu përsëri.",
  "form.err": "Nuk funksionoi. Kontrollo adresën dhe provo sërish, ose na shkruaj: hello@myrootsy.com",
  "footer.tagline": "Bota jote, në duart e tua. Ndihu si në shtëpi, kudo.",
  "footer.product": "Produkti",

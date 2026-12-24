@@ -264,6 +264,8 @@
  "form.note": "Deine E-Mail bleibt in unserer Datenbank in Deutschland. Du kannst dich jederzeit abmelden.",
  "form.ok": "Geschafft! Du stehst auf der Liste. Wir schreiben dir, sobald Rootsy in deinem Land verfügbar ist.",
  "form.okBiz": "Danke! Wir antworten dir per E-Mail.",
+ "form.check": "Fast geschafft! Öffne die E-Mail, die wir dir geschickt haben, und bestätige. Stehst du schon auf der Liste, kommt nichts.",
+ "form.expired": "Dieser Link ist nicht mehr gültig. Bitte melde dich noch einmal an.",
  "form.err": "Das hat nicht geklappt. Prüfe die Adresse und versuch es noch einmal oder schreib uns: hello@myrootsy.com",
  "footer.tagline": "Deine Welt, in deinen Händen. Fühl dich überall zuhause.",
  "footer.product": "Produkt",

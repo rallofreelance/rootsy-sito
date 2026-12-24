@@ -264,6 +264,8 @@
  "form.note": "Your email stays in our database in Germany. You can unsubscribe at any time.",
  "form.ok": "Done! You're on the list. We'll write to you when Rootsy arrives in your country.",
  "form.okBiz": "Thank you! We'll reply by email.",
+ "form.check": "Almost there! Open the email we sent you and confirm. If you're already on the list, nothing will arrive.",
+ "form.expired": "This link is no longer valid. Please sign up again.",
  "form.err": "That didn't work. Check the address and try again, or write to us: hello@myrootsy.com",
  "footer.tagline": "Your world, in your hands. Feel at home, anywhere.",
  "footer.product": "Product",

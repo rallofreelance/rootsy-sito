@@ -264,6 +264,8 @@
  "form.note": "Je e-mailadres blijft in onze database in Duitsland. Je kunt je altijd afmelden.",
  "form.ok": "Gelukt! Je staat op de lijst. We schrijven je zodra Rootsy in jouw land beschikbaar is.",
  "form.okBiz": "Bedankt! We antwoorden je per e-mail.",
+ "form.check": "Bijna klaar! Open de e-mail die we je hebben gestuurd en bevestig. Sta je al op de lijst, dan komt er niets.",
+ "form.expired": "Deze link is niet meer geldig. Meld je opnieuw aan.",
  "form.err": "Het is niet gelukt. Controleer het adres en probeer het opnieuw, of schrijf ons: hello@myrootsy.com",
  "footer.tagline": "Jouw wereld, in jouw handen. Voel je thuis, overal.",
  "footer.product": "Product",

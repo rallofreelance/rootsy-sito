@@ -264,6 +264,8 @@
  "form.note": "Tavs e-pasts paliek mūsu datubāzē Vācijā. Vari izstāties no saraksta jebkurā laikā.",
  "form.ok": "Gatavs! Tu esi sarakstā. Mēs tev uzrakstīsim, kad Rootsy ieradīsies tavā valstī.",
  "form.okBiz": "Paldies! Mēs tev atbildēsim pa e-pastu.",
+ "form.check": "Gandrīz gatavs! Atver e-pastu, ko tev nosūtījām, un apstiprini. Ja jau esi sarakstā, nekas nepienāks.",
+ "form.expired": "Šī saite vairs nav derīga. Piesakies vēlreiz.",
  "form.err": "Neizdevās. Pārbaudi adresi un mēģini vēlreiz vai raksti mums: hello@myrootsy.com",
  "footer.tagline": "Tava pasaule tavās rokās. Jūties kā mājās, jebkur.",
  "footer.product": "Produkts",
